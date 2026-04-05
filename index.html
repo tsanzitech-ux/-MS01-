@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MS01 Projects | Civil Engineering & Excavation – Pretoria North</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="MS01 Projects delivers professional civil engineering, excavation, foundation, and site-clearing services across Pretoria North and surrounding areas." />
+  <meta name="keywords" content="excavation Pretoria, foundations Pretoria North, site clearing, septic tanks, civil engineering South Africa, MS01 Projects" />
+  <meta name="author" content="MS01 Projects" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MS01 Projects | Civil Engineering & Excavation" />
+  <meta property="og:description" content="Professional civil engineering and excavation services in Pretoria North." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.ms01projects.co.za" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MS01 Projects",
+    "description": "Civil engineering, excavation, foundations, site clearing and septic tank services in Pretoria North.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "457 West Street",
+      "addressLocality": "Pretoria North",
+      "addressCountry": "ZA"
+    },
+    "telephone": "+27717973666",
+    "email": "info@mslogistics.co.za",
+    "url": "https://www.ms01projects.co.za"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* =============================================
+       CSS CUSTOM PROPERTIES
+    ============================================= */
+    :root {
+      --navy:   #14245e;
+      --navy-dark: #0d1840;
+      --orange: #f6991b;
+      --orange-dark: #d9820f;
+      --gray:   #888585;
+      --gray-light: #f5f5f5;
+      --white:  #ffffff;
+      --text-dark: #1a1a2e;
+      --text-body: #444;
+      --shadow: 0 4px 24px rgba(20,36,94,0.13);
+      --radius: 8px;
+      --transition: 0.3s ease;
+    }
+
+    /* =============================================
+       RESET & BASE
+    ============================================= */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      color: var(--text-body);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    h1, h2, h3, h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    /* =============================================
+       UTILITY CLASSES
+    ============================================= */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--gray);
+      max-width: 560px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: var(--radius);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      border-color: var(--orange);
+    }
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      border-color: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(246,153,27,0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--navy);
+      transform: translateY(-2px);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+    .btn-navy:hover {
+      background: var(--navy-dark);
+      border-color: var(--navy-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    /* Scroll reveal — starts hidden */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =============================================
+       NAVBAR
+    ============================================= */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 18px 0;
+      transition: background var(--transition), padding var(--transition), box-shadow var(--transition);
+    }
+
+    #navbar.scrolled {
+      background: var(--navy-dark);
+      padding: 12px 0;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Logo */
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-mark {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .logo-text .logo-ms {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.02em;
+    }
+    .logo-text .logo-ms span { color: var(--orange); }
+    .logo-text .logo-projects {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gray);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    /* Nav Links */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .nav-links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.82);
+      transition: color var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0;
+      width: 0; height: 2px;
+      background: var(--orange);
+      transition: width var(--transition);
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--white);
+    }
+    .nav-links a:hover::after, .nav-links a.active::after {
+      width: 100%;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 26px; height: 2.5px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+    /* Mobile Nav */
+    .mobile-nav {
+      display: none;
+      background: var(--navy-dark);
+      padding: 20px 24px 28px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .mobile-nav a {
+      display: block;
+      padding: 12px 0;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      transition: color var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--orange); }
+    .mobile-nav .btn { margin-top: 18px; width: 100%; justify-content: center; }
+    .mobile-nav.open { display: block; }
+
+    /* =============================================
+       HERO
+    ============================================= */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      background: var(--navy-dark);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Diagonal stripe accent */
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: 0; right: -60px;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(246,153,27,0.12) 0%, rgba(20,36,94,0.06) 100%);
+      transform: skewX(-8deg);
+      pointer-events: none;
+    }
+
+    /* Orange accent bar */
+    #hero::after {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 6px;
+      height: 100%;
+      background: var(--orange);
+    }
+
+    /* Decorative grid dots */
+    .hero-dots {
+      position: absolute;
+      bottom: 60px; right: 80px;
+      width: 180px; height: 180px;
+      background-image: radial-gradient(circle, rgba(246,153,27,0.35) 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      padding-top: 100px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(246,153,27,0.15);
+      border: 1px solid rgba(246,153,27,0.4);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 28px;
+    }
+    .hero-badge i { font-size: 0.75rem; }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.05;
+      margin-bottom: 24px;
+    }
+    .hero-title span { color: var(--orange); }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.72);
+      max-width: 520px;
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .stat-number {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--orange);
+      line-height: 1;
+    }
+    .stat-label {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.6);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-top: 4px;
+    }
+
+    /* Scroll indicator */
+    .scroll-down {
+      position: absolute;
+      bottom: 32px; left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      animation: bounce 2s infinite;
+    }
+    .scroll-down i { font-size: 1.1rem; }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* =============================================
+       ORANGE TICKER BAR
+    ============================================= */
+    .ticker-bar {
+      background: var(--orange);
+      overflow: hidden;
+      padding: 14px 0;
+    }
+
+    .ticker-inner {
+      display: flex;
+      gap: 60px;
+      white-space: nowrap;
+      animation: ticker 22s linear infinite;
+    }
+
+    .ticker-item {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy-dark);
+    }
+    .ticker-item i { font-size: 0.85rem; opacity: 0.7; }
+
+    @keyframes ticker {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* =============================================
+       ABOUT
+    ============================================= */
+    #about {
+      padding: 100px 0;
+      background: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-img-frame {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--navy);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Decorative construction illustration placeholder */
+    .about-illustration {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .illus-bg {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, var(--navy-dark) 0%, #1a3070 100%);
+    }
+
+    /* Ground layer */
+    .illus-ground {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 38%;
+      background: linear-gradient(180deg, #8B6914 0%, #6b4f10 100%);
+    }
+
+    /* Excavation pit */
+    .illus-pit {
+      position: absolute;
+      bottom: 38%; left: 25%; right: 20%;
+      height: 20%;
+      background: #5a3e0a;
+      border-radius: 4px 4px 0 0;
+    }
+
+    /* Sun / sky accent */
+    .illus-sun {
+      position: absolute;
+      top: 14%; right: 16%;
+      width: 60px; height: 60px;
+      background: var(--orange);
+      border-radius: 50%;
+      opacity: 0.9;
+      box-shadow: 0 0 40px rgba(246,153,27,0.5);
+    }
+
+    /* Simple crane silhouette */
+    .illus-crane-base {
+      position: absolute;
+      bottom: 38%;
+      right: 22%;
+      width: 10px; height: 30%;
+      background: var(--gray);
+    }
+    .illus-crane-arm {
+      position: absolute;
+      bottom: calc(38% + 30% - 10px);
+      right: 12%;
+      width: 30%;
+      height: 8px;
+      background: var(--gray);
+      transform-origin: right;
+    }
+    .illus-crane-cable {
+      position: absolute;
+      bottom: calc(38% + 10px);
+      right: 13%;
+      width: 2px; height: 18%;
+      background: var(--orange);
+    }
+
+    /* Truck silhouette */
+    .illus-truck {
+      position: absolute;
+      bottom: 38%;
+      left: 6%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .illus-truck-body {
+      width: 80px; height: 30px;
+      background: var(--orange);
+      border-radius: 3px 3px 0 0;
+    }
+    .illus-truck-cab {
+      width: 36px; height: 22px;
+      background: var(--orange-dark);
+      border-radius: 3px 3px 0 0;
+      margin-left: 44px;
+      margin-bottom: -22px;
+    }
+    .illus-truck-wheels {
+      display: flex;
+      gap: 32px;
+      padding: 0 6px;
+      margin-top: 1px;
+    }
+    .illus-wheel {
+      width: 16px; height: 16px;
+      background: var(--navy-dark);
+      border-radius: 50%;
+      border: 2px solid var(--gray);
+    }
+
+    /* Orange overlay badge */
+    .about-badge {
+      position: absolute;
+      bottom: -24px; right: -24px;
+      background: var(--orange);
+      color: var(--navy-dark);
+      border-radius: var(--radius);
+      padding: 20px 26px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .about-badge .big { font-family: 'Barlow Condensed', sans-serif; font-size: 2.8rem; font-weight: 800; line-height: 1; }
+    .about-badge .small { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px; }
+
+    .about-text .section-subtitle { max-width: 100%; }
+
+    .about-text p {
+      margin-bottom: 16px;
+      color: var(--text-body);
+      line-height: 1.75;
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .pillar {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px;
+      background: var(--gray-light);
+      border-radius: var(--radius);
+      border-left: 3px solid var(--orange);
+    }
+
+    .pillar-icon {
+      width: 36px; height: 36px;
+      background: var(--orange);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--white);
+      font-size: 0.9rem;
+    }
+
+    .pillar-text strong {
+      display: block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+    .pillar-text span { font-size: 0.83rem; color: var(--gray); }
+
+    /* =============================================
+       SERVICES
+    ============================================= */
+    #services {
+      padding: 100px 0;
+      background: var(--gray-light);
+    }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .services-header .section-subtitle { margin: 0 auto; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      box-shadow: 0 2px 12px rgba(20,36,94,0.07);
+      transition: transform var(--transition), box-shadow var(--transition);
+      position: relative;
+      overflow: hidden;
+      border-top: 4px solid transparent;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 40px rgba(20,36,94,0.15);
+      border-top-color: var(--orange);
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: -30px; right: -30px;
+      width: 100px; height: 100px;
+      background: var(--orange);
+      opacity: 0.04;
+      border-radius: 50%;
+      transition: var(--transition);
+    }
+    .service-card:hover::before { opacity: 0.08; transform: scale(1.5); }
+
+    .service-icon {
+      width: 60px; height: 60px;
+      background: linear-gradient(135deg, var(--navy) 0%, #1e3280 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--orange);
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+    .service-card:hover .service-icon {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--gray);
+      line-height: 1.65;
+    }
+
+    .service-more {
+      text-align: center;
+      margin-top: 48px;
+    }
+
+    /* =============================================
+       WHY CHOOSE US
+    ============================================= */
+    #why {
+      padding: 100px 0;
+      background: var(--navy-dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #why::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(246,153,27,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    #why .section-title { color: var(--white); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .why-intro .section-subtitle { color: rgba(255,255,255,0.6); }
+
+    .why-intro p {
+      color: rgba(255,255,255,0.7);
+      margin: 20px 0 36px;
+      line-height: 1.75;
+    }
+
+    .why-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .why-feature {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .why-feature:hover {
+      background: rgba(246,153,27,0.1);
+      border-color: rgba(246,153,27,0.3);
+    }
+
+    .why-feature .icon {
+      font-size: 1.6rem;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+
+    .why-feature h4 {
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .why-feature p {
+      font-size: 0.86rem;
+      color: rgba(255,255,255,0.58);
+      line-height: 1.55;
+    }
+
+    /* =============================================
+       TEAM
+    ============================================= */
+    #team {
+      padding: 100px 0;
+      background: var(--white);
+    }
+
+    .team-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .team-header .section-subtitle { margin: 0 auto; }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .team-card {
+      background: var(--gray-light);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(20,36,94,0.07);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .team-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .team-card-top {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      padding: 36px 28px 28px;
+      position: relative;
+      overflow: hidden;
+    }
+    .team-card-top::after {
+      content: '';
+      position: absolute;
+      bottom: -20px; right: -20px;
+      width: 80px; height: 80px;
+      background: var(--orange);
+      border-radius: 50%;
+      opacity: 0.18;
+    }
+
+    .team-avatar {
+      width: 72px; height: 72px;
+      background: var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 16px;
+      border: 3px solid rgba(255,255,255,0.2);
+    }
+
+    .team-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .team-role {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+
+    .team-card-body {
+      padding: 20px 28px 24px;
+    }
+    .team-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      font-size: 0.9rem;
+      color: var(--text-body);
+    }
+    .team-contact-item:last-child { border-bottom: none; }
+    .team-contact-item i {
+      width: 18px;
+      color: var(--navy);
+      flex-shrink: 0;
+      font-size: 0.85rem;
+    }
+    .team-contact-item a { color: var(--text-body); transition: color var(--transition); }
+    .team-contact-item a:hover { color: var(--orange); }
+
+    /* =============================================
+       CONTACT
+    ============================================= */
+    #contact {
+      padding: 100px 0;
+      background: var(--gray-light);
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .contact-header .section-subtitle { margin: 0 auto; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .contact-info h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-detail-icon {
+      width: 44px; height: 44px;
+      background: var(--navy);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--orange);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-detail-text strong {
+      display: block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-bottom: 3px;
+    }
+    .contact-detail-text a, .contact-detail-text span {
+      font-size: 0.96rem;
+      color: var(--text-dark);
+    }
+    .contact-detail-text a:hover { color: var(--orange); }
+
+    /* Hours */
+    .hours-box {
+      background: var(--navy);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-top: 8px;
+    }
+    .hours-box h4 {
+      color: var(--orange);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.75);
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-row .day { color: rgba(255,255,255,0.55); }
+
+    /* Form */
+    .contact-form {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-form h3 {
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid #ddd;
+      border-radius: var(--radius);
+      font-family: 'Barlow', sans-serif;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      background: var(--white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(246,153,27,0.15);
+    }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    .form-success {
+      display: none;
+      background: #e8f5e9;
+      border: 1px solid #a5d6a7;
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      color: #2e7d32;
+      font-weight: 500;
+      align-items: center;
+      gap: 10px;
+    }
+    .form-success.show { display: flex; }
+
+    /* =============================================
+       FOOTER
+    ============================================= */
+    footer {
+      background: var(--navy-dark);
+      padding: 60px 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.7;
+      margin: 16px 0 24px;
+      max-width: 320px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social-link {
+      width: 38px; height: 38px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+    .footer-social-link:hover {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .footer-col h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 20px;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 10px;
+    }
+    .footer-col ul li a {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.55);
+      transition: color var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .footer-col ul li a:hover { color: var(--orange); }
+    .footer-col ul li a i { font-size: 0.7rem; color: var(--orange); }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+    }
+    .footer-bottom p {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.35);
+    }
+    .footer-bottom a { color: var(--orange); }
+
+    /* =============================================
+       BACK TO TOP
+    ============================================= */
+    #back-to-top {
+      position: fixed;
+      bottom: 32px; right: 32px;
+      width: 46px; height: 46px;
+      background: var(--orange);
+      color: var(--white);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: 0 4px 16px rgba(246,153,27,0.45);
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity var(--transition), transform var(--transition);
+      z-index: 900;
+    }
+    #back-to-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #back-to-top:hover { background: var(--orange-dark); }
+
+    /* =============================================
+       RESPONSIVE
+    ============================================= */
+
+    /* Tablets */
+    @media (max-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid, .why-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .about-visual { max-width: 480px; margin: 0 auto; }
+      .why-features { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+
+      #hero { min-height: 90vh; }
+      .hero-stats { gap: 24px; }
+
+      .about-pillars { grid-template-columns: 1fr; }
+
+      .services-grid { grid-template-columns: 1fr; gap: 16px; }
+
+      .why-features { grid-template-columns: 1fr; }
+
+      .team-grid { grid-template-columns: 1fr; }
+
+      .form-row { grid-template-columns: 1fr; }
+
+      .contact-form { padding: 28px 20px; }
+
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+
+      #back-to-top { bottom: 20px; right: 20px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-ctas { flex-direction: column; }
+      .btn { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVBAR
+  ============================================= -->
+  <header>
+    <nav id="navbar">
+      <div class="container nav-inner">
+
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo" aria-label="MS01 Projects Home">
+          <!-- SVG Logo Mark -->
+          <svg class="logo-mark" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="46" height="46" rx="8" fill="#14245e"/>
+            <!-- Slash accents -->
+            <rect x="6" y="10" width="5" height="26" rx="2" fill="#f6991b" transform="rotate(-5 6 10)"/>
+            <rect x="12" y="10" width="5" height="26" rx="2" fill="#f6991b" transform="rotate(-5 12 10)"/>
+            <!-- MS text -->
+            <text x="20" y="32" font-family="Arial" font-weight="900" font-size="16" fill="white">MS</text>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-ms">MS<span>01</span></span>
+            <span class="logo-projects">Projects</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links" role="navigation" aria-label="Main navigation">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Desktop CTA -->
+        <a href="#contact" class="btn btn-primary nav-cta" style="padding: 10px 22px; font-size: 0.88rem;">
+          <i class="fas fa-hard-hat" aria-hidden="true"></i> Get a Quote
+        </a>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobile navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-hard-hat" aria-hidden="true"></i> Get a Free Quote
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =============================================
+         HERO
+    ============================================= -->
+    <section id="hero" aria-label="Hero section">
+      <div class="hero-dots" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            Pretoria North, South Africa
+          </div>
+          <h1 class="hero-title">
+            Building <span>Stronger</span><br />
+            Foundations for<br />
+            Your Projects
+          </h1>
+          <p class="hero-desc">
+            MS01 Projects delivers expert civil engineering, excavation, and ground-works solutions. From site clearing to septic installations — we get the job done right.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-clipboard-list" aria-hidden="true"></i> Request a Quote
+            </a>
+            <a href="#services" class="btn btn-outline">
+              <i class="fas fa-chevron-down" aria-hidden="true"></i> Our Services
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Core Services</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Committed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Expert Managers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- =============================================
+         TICKER BAR
+    ============================================= -->
+    <div class="ticker-bar" aria-hidden="true">
+      <div class="ticker-inner">
+        <!-- Duplicated for seamless loop -->
+        <span class="ticker-item"><i class="fas fa-hard-hat"></i> Clearing Stands</span>
+        <span class="ticker-item"><i class="fas fa-building"></i> Foundations</span>
+        <span class="ticker-item"><i class="fas fa-water"></i> Septic Tanks</span>
+        <span class="ticker-item"><i class="fas fa-truck-monster"></i> Excavation Works</span>
+        <span class="ticker-item"><i class="fas fa-tools"></i> Professional Team</span>
+        <span class="ticker-item"><i class="fas fa-map-marker-alt"></i> Pretoria North</span>
+        <!-- Duplicate -->
+        <span class="ticker-item"><i class="fas fa-hard-hat"></i> Clearing Stands</span>
+        <span class="ticker-item"><i class="fas fa-building"></i> Foundations</span>
+        <span class="ticker-item"><i class="fas fa-water"></i> Septic Tanks</span>
+        <span class="ticker-item"><i class="fas fa-truck-monster"></i> Excavation Works</span>
+        <span class="ticker-item"><i class="fas fa-tools"></i> Professional Team</span>
+        <span class="ticker-item"><i class="fas fa-map-marker-alt"></i> Pretoria North</span>
+      </div>
+    </div>
+
+    <!-- =============================================
+         ABOUT
+    ============================================= -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Visual -->
+          <div class="about-visual reveal">
+            <div class="about-img-frame">
+              <div class="about-illustration" aria-hidden="true">
+                <div class="illus-bg"></div>
+                <div class="illus-sun"></div>
+                <div class="illus-crane-arm"></div>
+                <div class="illus-crane-base"></div>
+                <div class="illus-crane-cable"></div>
+                <div class="illus-ground"></div>
+                <div class="illus-pit"></div>
+                <div class="illus-truck">
+                  <div style="display:flex; flex-direction:column;">
+                    <div class="illus-truck-cab"></div>
+                    <div class="illus-truck-body"></div>
+                    <div class="illus-truck-wheels">
+                      <div class="illus-wheel"></div>
+                      <div class="illus-wheel"></div>
+                      <div class="illus-wheel"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge" aria-label="Quality Guaranteed">
+              <div class="big">✓</div>
+              <div class="small">Quality<br>Guaranteed</div>
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="about-text reveal">
+            <span class="section-label">Who We Are</span>
+            <h2 class="section-title" id="about-heading">Reliable Civil Works,<br />Delivered On Time</h2>
+            <p>
+              MS01 Projects is a Pretoria-based civil engineering and ground-works company dedicated to delivering high-quality construction solutions for residential, commercial, and industrial clients.
+            </p>
+            <p>
+              With a hands-on, results-driven approach, our experienced team manages every project from initial site assessment through to completion — ensuring safety, precision, and value at every stage.
+            </p>
+            <p>
+              Based at 457 West Street, Pretoria North, we serve clients across the greater Gauteng area, building lasting infrastructure one project at a time.
+            </p>
+
+            <div class="about-pillars" role="list">
+              <div class="pillar" role="listitem">
+                <div class="pillar-icon" aria-hidden="true"><i class="fas fa-shield-alt"></i></div>
+                <div class="pillar-text">
+                  <strong>Safety First</strong>
+                  <span>Rigorous on-site safety protocols on every job.</span>
+                </div>
+              </div>
+              <div class="pillar" role="listitem">
+                <div class="pillar-icon" aria-hidden="true"><i class="fas fa-clock"></i></div>
+                <div class="pillar-text">
+                  <strong>On-Time Delivery</strong>
+                  <span>Committed to deadlines and project milestones.</span>
+                </div>
+              </div>
+              <div class="pillar" role="listitem">
+                <div class="pillar-icon" aria-hidden="true"><i class="fas fa-tools"></i></div>
+                <div class="pillar-text">
+                  <strong>Expert Equipment</strong>
+                  <span>Modern machinery for efficient excavation work.</span>
+                </div>
+              </div>
+              <div class="pillar" role="listitem">
+                <div class="pillar-icon" aria-hidden="true"><i class="fas fa-handshake"></i></div>
+                <div class="pillar-text">
+                  <strong>Client-Focused</strong>
+                  <span>Transparent communication throughout your project.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SERVICES
+    ============================================= -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-header reveal">
+          <span class="section-label">What We Do</span>
+          <h2 class="section-title" id="services-heading">Our Core Services</h2>
+          <p class="section-subtitle">
+            From raw land to solid foundations — we provide the full suite of civil ground-works services your project needs.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal" style="transition-delay: 0.05s;">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-tree"></i></div>
+            <h3>Clearing Stands</h3>
+            <p>
+              Professional vegetation clearing, bush removal, and site preparation. We strip land to grade and prepare it for construction — safely and efficiently.
+            </p>
+          </article>
+
+          <article class="service-card reveal" style="transition-delay: 0.12s;">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-layer-group"></i></div>
+            <h3>Foundations</h3>
+            <p>
+              Accurate foundation trenching, concrete placement, and strip or pad foundations for residential and commercial buildings. Engineered for lasting structural integrity.
+            </p>
+          </article>
+
+          <article class="service-card reveal" style="transition-delay: 0.19s;">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-water"></i></div>
+            <h3>Septic Tanks</h3>
+            <p>
+              Supply, excavation, installation, and backfill of septic tank systems. Compliant with local regulations and designed for long-term, trouble-free operation.
+            </p>
+          </article>
+
+          <article class="service-card reveal" style="transition-delay: 0.26s;">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-truck-monster"></i></div>
+            <h3>Excavation Works</h3>
+            <p>
+              General bulk and precision excavation using modern earthmoving equipment. Suitable for basements, trenches, pools, bulk earthworks, and more.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="service-more reveal">
+          <p style="color: var(--gray); margin-bottom: 20px;">Have a project that doesn't fit neatly into a category? Get in touch — we're happy to discuss your requirements.</p>
+          <a href="#contact" class="btn btn-navy">
+            <i class="fas fa-phone" aria-hidden="true"></i> Discuss Your Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         WHY CHOOSE US
+    ============================================= -->
+    <section id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="why-grid">
+
+          <div class="why-intro reveal">
+            <span class="section-label">Why MS01</span>
+            <h2 class="section-title" id="why-heading">Why Choose MS01 Projects?</h2>
+            <p>
+              When it comes to civil ground-works, choosing the right partner makes all the difference. We bring the expertise, equipment, and commitment that your project deserves.
+            </p>
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-clipboard-check" aria-hidden="true"></i> Get a Free Quote
+            </a>
+          </div>
+
+          <div class="why-features reveal" style="transition-delay: 0.1s;">
+
+            <div class="why-feature">
+              <div class="icon" aria-hidden="true"><i class="fas fa-medal"></i></div>
+              <h4>Proven Expertise</h4>
+              <p>An experienced management team that understands every aspect of civil and ground-works construction.</p>
+            </div>
+
+            <div class="why-feature">
+              <div class="icon" aria-hidden="true"><i class="fas fa-hard-hat"></i></div>
+              <h4>Safety Compliant</h4>
+              <p>Full health & safety compliance on every site, protecting your workers, neighbours, and investment.</p>
+            </div>
+
+            <div class="why-feature">
+              <div class="icon" aria-hidden="true"><i class="fas fa-tachometer-alt"></i></div>
+              <h4>Efficient Execution</h4>
+              <p>Modern plant and equipment mean faster turnaround without compromising on quality or safety.</p>
+            </div>
+
+            <div class="why-feature">
+              <div class="icon" aria-hidden="true"><i class="fas fa-comments"></i></div>
+              <h4>Clear Communication</h4>
+              <p>We keep clients informed at every stage — no surprises, no excuses. Just honest progress updates.</p>
+            </div>
+
+            <div class="why-feature">
+              <div class="icon" aria-hidden="true"><i class="fas fa-map-marked-alt"></i></div>
+              <h4>Local Knowledge</h4>
+              <p>Deep understanding of Pretoria's soil conditions, regulations, and terrain for better project outcomes.</p>
+            </div>
+
+            <div class="why-feature">
+              <div class="icon" aria-hidden="true"><i class="fas fa-coins"></i></div>
+              <h4>Competitive Pricing</h4>
+              <p>Transparent, fair quotations with no hidden costs. Quality civil works that fits your budget.</p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         TEAM
+    ============================================= -->
+    <section id="team" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="team-header reveal">
+          <span class="section-label">Our People</span>
+          <h2 class="section-title" id="team-heading">Meet the Team</h2>
+          <p class="section-subtitle">
+            Experienced professionals committed to delivering quality on every project.
+          </p>
+        </div>
+
+        <div class="team-grid">
+
+          <!-- Marian Kabwemba -->
+          <div class="team-card reveal">
+            <div class="team-card-top">
+              <div class="team-avatar" aria-hidden="true">MK</div>
+              <div class="team-name">Marian Kabwemba</div>
+              <div class="team-role">General Manager</div>
+            </div>
+            <div class="team-card-body">
+              <div class="team-contact-item">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <a href="tel:+27817389364">+27 81 738 9364</a>
+              </div>
+              <div class="team-contact-item">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:mya@ms01projects.co.za">mya@ms01projects.co.za</a>
+              </div>
+              <div class="team-contact-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <span>457 West Street, Pretoria North</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Simbarashe Enock Kanyoka -->
+          <div class="team-card reveal" style="transition-delay: 0.1s;">
+            <div class="team-card-top">
+              <div class="team-avatar" aria-hidden="true">SK</div>
+              <div class="team-name">Simbarashe E. Kanyoka</div>
+              <div class="team-role">Operations Manager</div>
+            </div>
+            <div class="team-card-body">
+              <div class="team-contact-item">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <a href="tel:+27717973666">+27 71 797 3666</a>
+              </div>
+              <div class="team-contact-item">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:simba@ms01projects.co.za">simba@ms01projects.co.za</a>
+              </div>
+              <div class="team-contact-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                <span>457 West Street, Pretoria North</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         CONTACT
+    ============================================= -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-header reveal">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-title" id="contact-heading">Request a Free Quote</h2>
+          <p class="section-subtitle">
+            Tell us about your project and our team will get back to you with a tailored quote.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <div class="contact-info reveal">
+            <h3>Contact Details</h3>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-detail-text">
+                <strong>Address</strong>
+                <span>457 West Street, Pretoria North</span>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true"><i class="fas fa-phone"></i></div>
+              <div class="contact-detail-text">
+                <strong>Phone</strong>
+                <a href="tel:+27717973666">+27 71 797 3666</a><br/>
+                <a href="tel:+27817389364">+27 81 738 9364</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+              <div class="contact-detail-text">
+                <strong>Email</strong>
+                <a href="mailto:info@mslogistics.co.za">info@mslogistics.co.za</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true"><i class="fas fa-globe"></i></div>
+              <div class="contact-detail-text">
+                <strong>Website</strong>
+                <a href="https://www.ms01projects.co.za" target="_blank" rel="noopener">www.ms01projects.co.za</a>
+              </div>
+            </div>
+
+            <div class="hours-box">
+              <h4><i class="fas fa-clock" aria-hidden="true"></i> &nbsp;Business Hours</h4>
+              <div class="hours-row"><span class="day">Mon – Fri</span><span>07:00 – 17:00</span></div>
+              <div class="hours-row"><span class="day">Saturday</span><span>08:00 – 13:00</span></div>
+              <div class="hours-row"><span class="day">Sunday</span><span>Closed</span></div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form reveal" style="transition-delay: 0.1s;">
+            <h3>Send Us a Message</h3>
+
+            <div class="form-success" id="form-success" role="alert" aria-live="polite">
+              <i class="fas fa-check-circle" aria-hidden="true"></i>
+              <span>Thank you! We'll be in touch within 24 hours.</span>
+            </div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name *</label>
+                  <input type="text" id="first-name" name="first-name" placeholder="John" required autocomplete="given-name" />
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name *</label>
+                  <input type="text" id="last-name" name="last-name" placeholder="Smith" required autocomplete="family-name" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+27 71 000 0000" autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service Required *</label>
+                <select id="service" name="service" required>
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="clearing">Clearing Stands</option>
+                  <option value="foundations">Foundations</option>
+                  <option value="septic">Septic Tanks</option>
+                  <option value="excavation">Excavation Works</option>
+                  <option value="other">Other / Multiple</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Project Details *</label>
+                <textarea id="message" name="message" placeholder="Tell us about your project — location, scope, timeline, and any other details…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="MS01 Projects Home">
+            <svg class="logo-mark" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="46" height="46" rx="8" fill="#f6991b"/>
+              <rect x="6" y="10" width="5" height="26" rx="2" fill="#14245e" transform="rotate(-5 6 10)"/>
+              <rect x="12" y="10" width="5" height="26" rx="2" fill="#14245e" transform="rotate(-5 12 10)"/>
+              <text x="20" y="32" font-family="Arial" font-weight="900" font-size="16" fill="white">MS</text>
+            </svg>
+            <div class="logo-text">
+              <span class="logo-ms">MS<span>01</span></span>
+              <span class="logo-projects">Projects</span>
+            </div>
+          </a>
+          <p>Professional civil engineering and ground-works solutions across Pretoria North and the greater Gauteng area. Building stronger foundations for your future.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="footer-social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="mailto:info@mslogistics.co.za" class="footer-social-link" aria-label="Email us"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about"><i class="fas fa-angle-right" aria-hidden="true"></i> About Us</a></li>
+            <li><a href="#services"><i class="fas fa-angle-right" aria-hidden="true"></i> Services</a></li>
+            <li><a href="#why"><i class="fas fa-angle-right" aria-hidden="true"></i> Why Choose Us</a></li>
+            <li><a href="#team"><i class="fas fa-angle-right" aria-hidden="true"></i> Our Team</a></li>
+            <li><a href="#contact"><i class="fas fa-angle-right" aria-hidden="true"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services"><i class="fas fa-angle-right" aria-hidden="true"></i> Clearing Stands</a></li>
+            <li><a href="#services"><i class="fas fa-angle-right" aria-hidden="true"></i> Foundations</a></li>
+            <li><a href="#services"><i class="fas fa-angle-right" aria-hidden="true"></i> Septic Tanks</a></li>
+            <li><a href="#services"><i class="fas fa-angle-right" aria-hidden="true"></i> Excavation Works</a></li>
+            <li><a href="#contact"><i class="fas fa-angle-right" aria-hidden="true"></i> Free Quote</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year"></span> MS01 Projects. All rights reserved. | 457 West Street, Pretoria North</p>
+        <p>Built by <a href="https://tsanzitech.co.za" target="_blank" rel="noopener">ClaudeBuilt</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- =============================================
+       JAVASCRIPT
+  ============================================= -->
+  <script>
+    // ── Footer year ──────────────────────────────
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // ── Navbar scroll behaviour ──────────────────
+    const navbar   = document.getElementById('navbar');
+    const backTop  = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      navbar.classList.toggle('scrolled', scrollY > 60);
+      backTop.classList.toggle('visible', scrollY > 400);
+      highlightNavLink();
+    });
+
+    // ── Hamburger / mobile nav ───────────────────
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close mobile nav on link click
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ── Active nav link highlight ────────────────
+    const sections  = document.querySelectorAll('section[id]');
+    const navLinks  = document.querySelectorAll('.nav-links a');
+
+    function highlightNavLink() {
+      const scrollPos = window.scrollY + 140;
+      sections.forEach(section => {
+        const top    = section.offsetTop;
+        const height = section.offsetHeight;
+        const id     = section.getAttribute('id');
+        if (scrollPos >= top && scrollPos < top + height) {
+          navLinks.forEach(a => a.classList.remove('active'));
+          const active = document.querySelector(`.nav-links a[href="#${id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }
+
+    // ── Scroll reveal ────────────────────────────
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(el => revealObserver.observe(el));
+
+    // ── Back to top ──────────────────────────────
+    backTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ── Contact form ─────────────────────────────
+    const form        = document.getElementById('contact-form');
+    const formSuccess = document.getElementById('form-success');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Basic validation
+      const required = form.querySelectorAll('[required]');
+      let valid = true;
+      required.forEach(field => {
+        field.style.borderColor = '';
+        if (!field.value.trim()) {
+          valid = false;
+          field.style.borderColor = '#e53935';
+          field.focus();
+        }
+      });
+
+      if (!valid) return;
+
+      // Show success message
+      formSuccess.classList.add('show');
+      form.reset();
+
+      // Build mailto
+      const firstName = form.querySelector('#first-name').value;
+      const lastName  = form.querySelector('#last-name').value;
+      const email     = form.querySelector('#email').value;
+      const phone     = form.querySelector('#phone').value;
+      const service   = form.querySelector('#service').value;
+      const message   = form.querySelector('#message').value;
+
+      const body = `Name: ${firstName} ${lastName}%0D%0AEmail: ${email}%0D%0APhone: ${phone}%0D%0AService: ${service}%0D%0A%0D%0AMessage:%0D%0A${encodeURIComponent(message)}`;
+      setTimeout(() => {
+        window.location.href = `mailto:info@mslogistics.co.za?subject=Website Enquiry – MS01 Projects&body=${body}`;
+      }, 800);
+
+      // Hide success after 6s
+      setTimeout(() => formSuccess.classList.remove('show'), 6000);
+    });
+
+    // Remove red border on input
+    form.querySelectorAll('input, select, textarea').forEach(field => {
+      field.addEventListener('input', () => {
+        field.style.borderColor = '';
+      });
+    });
+  </script>
+
+</body>
+</html>
